@@ -20,6 +20,6 @@ jobs:
       - run: npm ci
       # Hard-coded colours, palette classes, font sizes and radii may go down, never up.
       - name: Design-system check
-        run: npx ds-check
+        run: npx --no -- ds-check
       # next build type-checks as well.
       - run: npm run build
