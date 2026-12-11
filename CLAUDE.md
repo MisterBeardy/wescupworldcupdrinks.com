@@ -2,7 +2,7 @@
 
 ## Design system
 Uses @misterbeardy/design-system (github.com/MisterBeardy/design-system).
-- Installed via: github:MisterBeardy/design-system#v1.1.0
+- Installed via: github:MisterBeardy/design-system#v1.6.0
 - Pre-deploy: switch to the latest pinned tag (file: breaks cloud builds)
 - Accent: hue 95, chroma 0.15 (key "wescup" in app-registry.js), pasted in
   app/globals.css
@@ -18,6 +18,10 @@ Uses @misterbeardy/design-system (github.com/MisterBeardy/design-system).
 - Settings/list/stats UI uses Group/Row/GlyphTile/Segmented/Switch/StatStrip.
   Colour goes on the glyph tile, never on the card surface. Data colour never
   collapses into the accent. Team flags are the only per-team colour.
+- CI runs `npx ds-check` (.github/workflows/ci.yml); ds-check.json holds the
+  baseline of hard-coded colours, Tailwind palette classes, font sizes and
+  radii. Lower it, never raise
+  it: after lowering a count, run `npx ds-check --update` and commit the file.
 - Before UI work, read node_modules/@misterbeardy/design-system/readme.md —
   especially "Visual language" — and the .prompt.md beside each component used.
 - Never copy tokens; never hardcode a color that exists as a token.

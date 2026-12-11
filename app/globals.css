@@ -2,7 +2,7 @@
 @import "tailwindcss";
 
 /* App accent — pasted from accentCssFor("wescup") in
-   @misterbeardy/design-system v1.1.0. Declare the accent nowhere else. */
+   @misterbeardy/design-system v1.6.0. Declare the accent nowhere else. */
 :root {
   --accent: oklch(0.54 0.15 95);
   --accent-soft: oklch(0.95 0.03 95);
