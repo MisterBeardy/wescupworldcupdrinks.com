@@ -1,0 +1,31 @@
+{
+  "baseline": {
+    "colours": 19,
+    "palette": 0,
+    "fontSizes": 27,
+    "radii": 0
+  },
+  "files": {
+    "app/layout.tsx": {
+      "colours": 2
+    },
+    "app/manifest.ts": {
+      "colours": 2
+    },
+    "components/Bracket.tsx": {
+      "fontSizes": 11
+    },
+    "components/GamePage.tsx": {
+      "fontSizes": 2
+    },
+    "components/ScorePanel.tsx": {
+      "fontSizes": 11
+    },
+    "components/TeamCard.tsx": {
+      "fontSizes": 3
+    },
+    "lib/brandIcon.tsx": {
+      "colours": 15
+    }
+  }
+}
