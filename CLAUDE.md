@@ -2,7 +2,7 @@
 
 ## Design system
 Uses @misterbeardy/design-system (github.com/MisterBeardy/design-system).
-- Installed via: github:MisterBeardy/design-system#v1.7.0
+- Installed via: github:MisterBeardy/design-system#v1.7.1
 - Pre-deploy: switch to the latest pinned tag (file: breaks cloud builds)
 - Accent: hue 95, chroma 0.15 (key "wescup" in app-registry.js), pasted in
   app/globals.css
