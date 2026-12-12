@@ -8,7 +8,7 @@
     "start": "next start"
   },
   "dependencies": {
-    "@misterbeardy/design-system": "github:MisterBeardy/design-system#v1.7.0",
+    "@misterbeardy/design-system": "github:MisterBeardy/design-system#v1.7.1",
     "next": "16.4.5",
     "react": "19.2.4",
     "react-dom": "19.2.4"
