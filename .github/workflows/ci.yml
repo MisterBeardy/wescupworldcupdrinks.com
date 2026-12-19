@@ -23,3 +23,6 @@ jobs:
         run: npx --no -- ds-check
       # next build type-checks as well.
       - run: npm run build
+      # Alt+N dev notes are development only: fail if any of the widget got into the build.
+      - name: Dev notes kept out of the build
+        run: npm run check-build

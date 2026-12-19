@@ -3,9 +3,12 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
+    "dev": "next dev -H 127.0.0.1",
     "build": "next build",
-    "start": "next start"
+    "start": "next start",
+    "notes": "dev-notes list",
+    "notes:done": "dev-notes done",
+    "check-build": "dev-notes check-build .next/static && dev-notes check-build .next/server"
   },
   "dependencies": {
     "@misterbeardy/design-system": "github:MisterBeardy/design-system#v1.7.1",
@@ -14,6 +17,7 @@
     "react-dom": "19.2.4"
   },
   "devDependencies": {
+    "@misterbeardy/dev-notes": "github:MisterBeardy/dev-notes#v0.3.0",
     "@tailwindcss/postcss": "^4",
     "@types/node": "^20",
     "@types/react": "^19",

@@ -3,3 +3,5 @@ node_modules
 .env.local
 .env
 *.tsbuildinfo
+# Dev notes (@misterbeardy/dev-notes): kept on this machine, never committed
+/.devnotes/

@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from 'next'
 import '@misterbeardy/design-system/styles.css'
 import './globals.css'
+import { DevNotes } from '@/components/DevNotes'
 
 export const metadata: Metadata = {
   title: 'The Wes Cup — World Cup 2026 Drinking Game',
@@ -39,7 +40,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             first paint so the page never flashes the wrong theme. */}
         <script dangerouslySetInnerHTML={{ __html: THEME_SCRIPT }} />
       </head>
-      <body className="antialiased">{children}</body>
+      <body className="antialiased">
+        <DevNotes />
+        {children}
+      </body>
     </html>
   )
 }
