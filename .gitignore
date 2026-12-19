@@ -5,3 +5,5 @@ node_modules
 *.tsbuildinfo
 # Dev notes (@misterbeardy/dev-notes): kept on this machine, never committed
 /.devnotes/
+# Local server output (next dev/start logs); can hold this machine's LAN address
+*.log
